@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Software engineer portfolio highlighting experience, projects, and community contributions." />
+    <title>Software Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav">
+        <div class="nav__brand">
+          <a class="nav__logo" href="#top" aria-label="Back to top">
+            <span class="nav__monogram">SE</span>
+            <span class="nav__name">Software Engineer</span>
+          </a>
+        </div>
+        <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav__links" id="primary-navigation" data-open="false">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#writing">Writing</a>
+          <a href="#contact">Contact</a>
+          <a class="nav__cta" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="hero">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Hello, I'm</p>
+          <h1>Jordan Carter</h1>
+          <p class="hero__headline">Software Engineer crafting dependable backend systems and human-centered developer tooling.</p>
+          <p class="hero__summary">
+            I design and build resilient services that power customer experiences at scale. From API platforms to observability pipelines,
+            I love turning complex requirements into elegant solutions.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#contact">Let's collaborate</a>
+            <a class="button button--ghost" href="#projects">View projects</a>
+          </div>
+          <ul class="hero__meta">
+            <li>
+              <span class="meta__label">Current focus</span>
+              <span class="meta__value">Developer experience · Platform engineering</span>
+            </li>
+            <li>
+              <span class="meta__label">Location</span>
+              <span class="meta__value">Remote · Open to relocation</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="hero__visual" aria-labelledby="hero-portrait-caption">
+          <div class="hero__portrait-placeholder" role="img" aria-label="Portrait placeholder"></div>
+          <figcaption id="hero-portrait-caption">Portrait and highlight reel coming soon.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-heading">
+        <div class="section__heading">
+          <h2 id="about-heading">About</h2>
+          <p class="section__subtitle">A curious builder with a bias for shipping impactful products.</p>
+        </div>
+        <div class="about__layout">
+          <div class="about__story">
+            <p>
+              Over the past 6 years I've helped fast-growing teams develop reliable infrastructure, craft polished user experiences, and
+              mentor engineers. I enjoy working across the stack, with a particular love for backend architecture, API design, and tooling that
+              amplifies developer productivity.
+            </p>
+            <p>
+              When I'm not shipping features, you can find me writing about distributed systems, contributing to open source, or sketching the next
+              side project idea.
+            </p>
+          </div>
+          <aside class="about__stats" aria-label="Key milestones">
+            <dl>
+              <div>
+                <dt>6+</dt>
+                <dd>Years of experience delivering production software</dd>
+              </div>
+              <div>
+                <dt>12</dt>
+                <dd>Products launched across SaaS, fintech, and e-commerce</dd>
+              </div>
+              <div>
+                <dt>3x</dt>
+                <dd>Team lead for critical platform and reliability projects</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience" aria-labelledby="experience-heading">
+        <div class="section__heading">
+          <h2 id="experience-heading">Experience</h2>
+          <p class="section__subtitle">Impact-driven roles across high-growth startups and platform teams.</p>
+        </div>
+        <div class="experience__timeline">
+          <article class="experience__item">
+            <header>
+              <h3>Senior Software Engineer · Flux Labs</h3>
+              <p class="experience__meta">2022 — Present · Remote</p>
+            </header>
+            <ul>
+              <li>Led the design and rollout of an event-driven architecture that reduced incident volume by 45%.</li>
+              <li>Built a developer portal with self-service provisioning, cutting onboarding time from weeks to days.</li>
+              <li>Introduced automated performance regression checks, improving release confidence.</li>
+            </ul>
+            <div class="experience__tags">
+              <span>Go</span>
+              <span>Kubernetes</span>
+              <span>PostgreSQL</span>
+              <span>gRPC</span>
+              <span>Terraform</span>
+            </div>
+          </article>
+
+          <article class="experience__item">
+            <header>
+              <h3>Software Engineer · Northwind Commerce</h3>
+              <p class="experience__meta">2019 — 2022 · Seattle, WA</p>
+            </header>
+            <ul>
+              <li>Architected a unified payments API powering 3 product lines and processing $50M+ monthly.</li>
+              <li>Implemented cross-service observability stack, reducing mean-time-to-repair by 30%.</li>
+              <li>Mentored junior engineers and interns; developed onboarding curriculum adopted company-wide.</li>
+            </ul>
+            <div class="experience__tags">
+              <span>Python</span>
+              <span>Django</span>
+              <span>AWS</span>
+              <span>Kafka</span>
+              <span>Datadog</span>
+            </div>
+          </article>
+
+          <article class="experience__item">
+            <header>
+              <h3>Software Engineer · Holo Analytics</h3>
+              <p class="experience__meta">2017 — 2019 · Portland, OR</p>
+            </header>
+            <ul>
+              <li>Developed forecasting tools that boosted customer retention by 18% for enterprise clients.</li>
+              <li>Collaborated with design to optimize dashboards, increasing feature adoption by 27%.</li>
+              <li>Maintained data pipelines handling 4TB/day of streaming events with strict SLAs.</li>
+            </ul>
+            <div class="experience__tags">
+              <span>Node.js</span>
+              <span>TypeScript</span>
+              <span>Snowflake</span>
+              <span>Airflow</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills" aria-labelledby="skills-heading">
+        <div class="section__heading">
+          <h2 id="skills-heading">Skills & Toolkit</h2>
+          <p class="section__subtitle">Technologies I lean on to move fast and build resilient systems.</p>
+        </div>
+        <div class="skills__grid">
+          <article>
+            <h3>Languages</h3>
+            <ul>
+              <li>Go</li>
+              <li>TypeScript</li>
+              <li>Python</li>
+              <li>Rust</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Frameworks & Libraries</h3>
+            <ul>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Express</li>
+              <li>FastAPI</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Cloud & Infrastructure</h3>
+            <ul>
+              <li>AWS</li>
+              <li>GCP</li>
+              <li>Kubernetes</li>
+              <li>Serverless</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Developer Experience</h3>
+            <ul>
+              <li>CI/CD pipelines</li>
+              <li>Observability</li>
+              <li>Infrastructure as Code</li>
+              <li>Testing automation</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects" aria-labelledby="projects-heading">
+        <div class="section__heading">
+          <h2 id="projects-heading">Featured Projects</h2>
+          <p class="section__subtitle">Highlights from recent work and passion projects.</p>
+        </div>
+        <div class="projects__grid">
+          <article class="project-card">
+            <div class="project-card__media" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3>Relay API Platform</h3>
+              <p>
+                Unified API gateway with developer portal, analytics, and self-service onboarding. Reduced integration time from 4 weeks to 5 days
+                for partner teams.
+              </p>
+              <ul class="project-card__tags">
+                <li>Go</li>
+                <li>GraphQL</li>
+                <li>Next.js</li>
+                <li>AWS</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link">View case study</a>
+                <a href="#" class="project-card__link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3>Pulse Observability Suite</h3>
+              <p>
+                Automated telemetry pipeline bundling tracing, metrics, and alerting. Empowered teams to self-service dashboards and triage incidents
+                faster.
+              </p>
+              <ul class="project-card__tags">
+                <li>TypeScript</li>
+                <li>OpenTelemetry</li>
+                <li>Kafka</li>
+                <li>Terraform</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link">View live demo</a>
+                <a href="#" class="project-card__link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3>Beacon Incident Assistant</h3>
+              <p>
+                Incident response chatbot integrating with Slack and PagerDuty to surface runbooks, system health, and postmortem templates in
+                seconds.
+              </p>
+              <ul class="project-card__tags">
+                <li>Python</li>
+                <li>LangChain</li>
+                <li>Slack API</li>
+                <li>Redis</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link">View case study</a>
+                <a href="#" class="project-card__link">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section open-source" id="open-source" aria-labelledby="open-source-heading">
+        <div class="section__heading">
+          <h2 id="open-source-heading">Open Source & Community</h2>
+          <p class="section__subtitle">Giving back and collaborating with the developer ecosystem.</p>
+        </div>
+        <ul class="open-source__list">
+          <li>
+            <h3>Maintainer · `observa/cli`</h3>
+            <p>CLI for managing observability playbooks used by 1k+ engineers across multiple organizations.</p>
+          </li>
+          <li>
+            <h3>Contributor · `open-telemetry/opentelemetry-go`</h3>
+            <p>Implemented batching exporter improvements reducing CPU usage by 15% under high throughput loads.</p>
+          </li>
+          <li>
+            <h3>Organizer · Portland Systems Meetup</h3>
+            <p>Co-curate monthly talks and mentor early career engineers on distributed systems fundamentals.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section writing" id="writing" aria-labelledby="writing-heading">
+        <div class="section__heading">
+          <h2 id="writing-heading">Writing & Speaking</h2>
+          <p class="section__subtitle">Stories, lessons, and talks about building resilient systems.</p>
+        </div>
+        <div class="writing__grid">
+          <article class="writing__item">
+            <h3><a href="#">Designing Incident-Ready Services</a></h3>
+            <p>Talk from LeadDev on weaving reliability patterns into greenfield products without slowing delivery.</p>
+            <span class="writing__meta">Conference · 2024</span>
+          </article>
+          <article class="writing__item">
+            <h3><a href="#">Building a Developer Portal that Engineers Love</a></h3>
+            <p>Blog post covering UX research, architecture choices, and change management lessons.</p>
+            <span class="writing__meta">Article · 12 min read</span>
+          </article>
+          <article class="writing__item">
+            <h3><a href="#">Productionizing OpenTelemetry at Scale</a></h3>
+            <p>Deep dive on migrating a monolithic monitoring stack to a streaming telemetry pipeline.</p>
+            <span class="writing__meta">Article · 15 min read</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+        <div class="section__heading">
+          <h2 id="testimonials-heading">Testimonials</h2>
+          <p class="section__subtitle">Feedback from collaborators, mentors, and teammates.</p>
+        </div>
+        <div class="testimonials__carousel" role="list">
+          <article class="testimonial" role="listitem">
+            <blockquote>
+              “Jordan is the kind of engineer every team wants: thoughtful, pragmatic, and relentless about delivering quality.”
+            </blockquote>
+            <p class="testimonial__author">Alicia Nguyen · Director of Engineering, Flux Labs</p>
+          </article>
+          <article class="testimonial" role="listitem">
+            <blockquote>
+              “Their focus on developer experience has transformed how we ship software. Our pipelines have never been smoother.”
+            </blockquote>
+            <p class="testimonial__author">Marcus Lee · Staff Engineer, Northwind Commerce</p>
+          </article>
+          <article class="testimonial" role="listitem">
+            <blockquote>
+              “Jordan combines deep technical expertise with empathy. They raised the bar for our engineering culture.”
+            </blockquote>
+            <p class="testimonial__author">Priya Kapoor · Product Manager, Holo Analytics</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-heading">
+        <div class="section__heading">
+          <h2 id="contact-heading">Contact</h2>
+          <p class="section__subtitle">Let's chat about building something impactful together.</p>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__cta">
+            <p>
+              I'm actively collaborating with teams solving complex platform challenges. Reach out—I'd love to connect and learn more about
+              what you're building.
+            </p>
+            <a class="button button--primary" href="mailto:jordan@portfolio.dev">Email me</a>
+          </div>
+          <div class="contact__links">
+            <h3>Elsewhere</h3>
+            <ul>
+              <li><a href="#">GitHub</a></li>
+              <li><a href="#">LinkedIn</a></li>
+              <li><a href="#">X (Twitter)</a></li>
+              <li><a href="#">Dev.to</a></li>
+            </ul>
+          </div>
+          <div class="contact__details">
+            <h3>Availability</h3>
+            <ul>
+              <li>Open to senior/staff backend or platform roles</li>
+              <li>Advisory for developer tooling startups</li>
+              <li>Speaking opportunities on observability & DX</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__content">
+        <p>© <span id="current-year">2025</span> Jordan Carter. All rights reserved.</p>
+        <div class="site-footer__links">
+          <a href="#top">Back to top</a>
+          <a href="#open-source">Open source</a>
+          <a href="#writing">Writing</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        const yearElement = document.getElementById("current-year");
+        if (yearElement) {
+          yearElement.textContent = new Date().getFullYear();
+        }
+
+        const navToggle = document.querySelector(".nav__toggle");
+        const navLinks = document.getElementById("primary-navigation");
+
+        if (navToggle && navLinks) {
+          navToggle.addEventListener("click", () => {
+            const isOpen = navLinks.dataset.open === "true";
+            navLinks.dataset.open = String(!isOpen);
+            navToggle.setAttribute("aria-expanded", String(!isOpen));
+          });
+
+          navLinks.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+              navLinks.dataset.open = "false";
+              navToggle.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
